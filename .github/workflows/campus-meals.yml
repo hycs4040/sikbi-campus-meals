@@ -1,0 +1,52 @@
+name: Publish UOS campus meals
+on:
+  schedule:
+    - cron: '0 0 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: publish-uos-meals
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install dependencies and test
+        run: |
+          python -m pip install -r collector/requirements.txt
+          python -m unittest discover -s collector/tests -v
+      - name: Collect and validate current Seoul week
+        run: |
+          set -euo pipefail
+          dir="$(mktemp -d)"
+          for attempt in 1 2 3; do
+            if python collector/scripts/collect_uos.py --output "$dir/snapshots.json" &&
+              python collector/scripts/extract_uos.py "$dir/snapshots.json" "$dir/meals.json" &&
+              python collector/scripts/publish_week.py "$dir/meals.json" "$dir/validated" --schema collector/schemas/meal.schema.json; then
+              week="$(python -c 'import json,sys; print(json.load(open(sys.argv[1]))["week_start"])' "$dir/validated/status.json")"
+              if cmp -s "$dir/validated/$week.json" "$week.json" &&
+                python -c 'import json,sys; a,b=(json.load(open(p)) for p in sys.argv[1:]); a.pop("updated_at",None); b.pop("updated_at",None); sys.exit(a!=b)' "$dir/validated/status.json" status.json; then
+                echo "The validated edition is already published."
+              else
+                cp "$dir/validated/$week.json" "$dir/validated/status.json" .
+                git add -- "$week.json" status.json
+              fi
+              exit 0
+            fi
+            if [ "$attempt" -lt 3 ]; then sleep 1800; fi
+          done
+          echo "::error::Weekly collection or validation failed. Previous edition preserved."
+          exit 1
+      - name: Publish validated edition
+        run: |
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Publish validated UOS campus meals'
+          git push origin HEAD:main
