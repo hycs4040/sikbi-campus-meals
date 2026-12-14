@@ -1,0 +1,1879 @@
+[
+  {
+    "date": "2026-12-14",
+    "cafeteria": "양식당",
+    "meal_type": "점심",
+    "menu_name": "고구마치즈돈까스",
+    "menu_items": [
+      "고구마치즈돈까스"
+    ],
+    "price": 6000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "13:50"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "cafeteria": "양식당",
+    "meal_type": "점심",
+    "menu_name": "상하이스파게티",
+    "menu_items": [
+      "상하이스파게티"
+    ],
+    "price": 7000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "13:50"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "cafeteria": "양식당",
+    "meal_type": "점심",
+    "menu_name": "소시지&함박스테이크",
+    "menu_items": [
+      "소시지&함박스테이크"
+    ],
+    "price": 8000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "13:50"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "cafeteria": "양식당",
+    "meal_type": "점심",
+    "menu_name": "쏘이까스",
+    "menu_items": [
+      "쏘이까스"
+    ],
+    "price": 5500,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "13:50"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "cafeteria": "양식당",
+    "meal_type": "점심",
+    "menu_name": "치킨까스",
+    "menu_items": [
+      "치킨까스"
+    ],
+    "price": 6000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "13:50"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "cafeteria": "양식당",
+    "meal_type": "점심",
+    "menu_name": "파스타샐러드",
+    "menu_items": [
+      "파스타샐러드"
+    ],
+    "price": 5000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "13:50"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "cafeteria": "양식당",
+    "meal_type": "점심",
+    "menu_name": "페퍼로니 피자(2인)",
+    "menu_items": [
+      "페퍼로니 피자(2인)"
+    ],
+    "price": 9900,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "13:50"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "cafeteria": "이룸라운지",
+    "meal_type": "아침",
+    "menu_name": "김밥",
+    "menu_items": [
+      "김밥"
+    ],
+    "price": 3000,
+    "quantity_limit": 20,
+    "operating_hours": [
+      {
+        "start": "08:00",
+        "end": "09:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "cafeteria": "이룸라운지",
+    "meal_type": "점심",
+    "menu_name": "에비동",
+    "menu_items": [
+      "에비동",
+      "잡곡밥",
+      "김치국",
+      "왕새우튀김",
+      "망향비빔국수",
+      "단무지무침"
+    ],
+    "price": 7000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "14:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "cafeteria": "이룸라운지",
+    "meal_type": "저녁",
+    "menu_name": "등촌샤브국",
+    "menu_items": [
+      "등촌샤브국",
+      "잡곡밥",
+      "산적데리야끼조림",
+      "참치두부조림",
+      "상추겉절이",
+      "양념깻잎지"
+    ],
+    "price": 7000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "17:30",
+        "end": "19:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "cafeteria": "자연과학관",
+    "meal_type": "점심",
+    "menu_name": "숯불맛돈불고기",
+    "menu_items": [
+      "숯불맛돈불고기",
+      "된장찌개",
+      "불닭소스메알조림",
+      "열무나물",
+      "쌈무",
+      "김치"
+    ],
+    "price": 6000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "14:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "cafeteria": "자연과학관",
+    "meal_type": "저녁",
+    "menu_name": "칠리새우볶음밥",
+    "menu_items": [
+      "칠리새우볶음밥",
+      "유부장국",
+      "치킨텐더&소스",
+      "콩나물무침",
+      "우엉조림",
+      "김치"
+    ],
+    "price": 6000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "17:30",
+        "end": "19:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "cafeteria": "학생회관",
+    "meal_type": "아침",
+    "menu_name": "된장찌개",
+    "menu_items": [
+      "된장찌개",
+      "너비아니&소스",
+      "햄양배추볶음",
+      "오이부추무침",
+      "김치"
+    ],
+    "price": 1000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "08:30",
+        "end": "09:10"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "cafeteria": "학생회관",
+    "meal_type": "점심",
+    "menu_name": "라면",
+    "menu_items": [
+      "라면"
+    ],
+    "price": 2500,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:00",
+        "end": "13:50"
+      },
+      {
+        "start": "15:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "cafeteria": "학생회관",
+    "meal_type": "점심",
+    "menu_name": "삼겹살김치덮밥",
+    "menu_items": [
+      "삼겹살김치덮밥",
+      "미트볼크림소스",
+      "우엉조림",
+      "쥐어채볶음",
+      "깍두기"
+    ],
+    "price": 5000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:00",
+        "end": "14:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "cafeteria": "학생회관",
+    "meal_type": "점심",
+    "menu_name": "쇠고기미역국",
+    "menu_items": [
+      "쇠고기미역국",
+      "우거지지짐",
+      "양배추샐러드&소스",
+      "깍두기"
+    ],
+    "price": 3800,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:00",
+        "end": "14:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "cafeteria": "학생회관",
+    "meal_type": "점심",
+    "menu_name": "오징어해장라면",
+    "menu_items": [
+      "오징어해장라면"
+    ],
+    "price": 3300,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:00",
+        "end": "13:50"
+      },
+      {
+        "start": "15:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "cafeteria": "학생회관",
+    "meal_type": "저녁",
+    "menu_name": "고기손만둣국",
+    "menu_items": [
+      "고기손만둣국",
+      "묵은지지짐",
+      "부추당근무침",
+      "깍두기"
+    ],
+    "price": 3800,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "17:00",
+        "end": "18:30"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "cafeteria": "학생회관",
+    "meal_type": "저녁",
+    "menu_name": "육고사리국밥",
+    "menu_items": [
+      "육고사리국밥",
+      "꼬들쏘야",
+      "감자채볶음",
+      "연근조림",
+      "김치"
+    ],
+    "price": 5000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "17:00",
+        "end": "18:30"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "cafeteria": "양식당",
+    "meal_type": "점심",
+    "menu_name": "가쓰오볶음우동",
+    "menu_items": [
+      "가쓰오볶음우동"
+    ],
+    "price": 7000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "13:50"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "cafeteria": "양식당",
+    "meal_type": "점심",
+    "menu_name": "고구마치즈돈까스",
+    "menu_items": [
+      "고구마치즈돈까스"
+    ],
+    "price": 6000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "13:50"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "cafeteria": "양식당",
+    "meal_type": "점심",
+    "menu_name": "고추마요치킨",
+    "menu_items": [
+      "고추마요치킨"
+    ],
+    "price": 6000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "13:50"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "cafeteria": "양식당",
+    "meal_type": "점심",
+    "menu_name": "데리야끼핫치킨스테이크",
+    "menu_items": [
+      "데리야끼핫치킨스테이크"
+    ],
+    "price": 7000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "13:50"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "cafeteria": "양식당",
+    "meal_type": "점심",
+    "menu_name": "쏘이까스",
+    "menu_items": [
+      "쏘이까스"
+    ],
+    "price": 5500,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "13:50"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "cafeteria": "양식당",
+    "meal_type": "점심",
+    "menu_name": "치킨까스",
+    "menu_items": [
+      "치킨까스"
+    ],
+    "price": 6000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "13:50"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "cafeteria": "양식당",
+    "meal_type": "점심",
+    "menu_name": "치킨텐더샐러드",
+    "menu_items": [
+      "치킨텐더샐러드"
+    ],
+    "price": 5000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "13:50"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "cafeteria": "이룸라운지",
+    "meal_type": "아침",
+    "menu_name": "김밥",
+    "menu_items": [
+      "김밥"
+    ],
+    "price": 3000,
+    "quantity_limit": 20,
+    "operating_hours": [
+      {
+        "start": "08:00",
+        "end": "09:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "cafeteria": "이룸라운지",
+    "meal_type": "점심",
+    "menu_name": "닭갈비볶음밥",
+    "menu_items": [
+      "닭갈비볶음밥",
+      "시금치된장국",
+      "타코야끼*가쓰오부시",
+      "우엉땅콩조림",
+      "호박양파볶음",
+      "락교"
+    ],
+    "price": 7000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "14:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "cafeteria": "이룸라운지",
+    "meal_type": "점심",
+    "menu_name": "제주고기국수",
+    "menu_items": [
+      "제주고기국수",
+      "잡곡밥",
+      "안흥찐빵",
+      "호박양파볶음",
+      "락교",
+      "요구르트"
+    ],
+    "price": 7000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "14:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "cafeteria": "이룸라운지",
+    "meal_type": "저녁",
+    "menu_name": "짜계치덮밥",
+    "menu_items": [
+      "짜계치덮밥",
+      "잡곡밥",
+      "짬뽕국물",
+      "계란후라이*치즈",
+      "모듬튀김*칠리소스",
+      "짜사이채무침"
+    ],
+    "price": 7000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "17:30",
+        "end": "19:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "cafeteria": "자연과학관",
+    "meal_type": "점심",
+    "menu_name": "묵은지찜닭",
+    "menu_items": [
+      "묵은지찜닭",
+      "애호박새우젓국",
+      "어묵볶음",
+      "청경채겉절이",
+      "명엽채조림",
+      "깍두기"
+    ],
+    "price": 6000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "14:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "cafeteria": "자연과학관",
+    "meal_type": "저녁",
+    "menu_name": "경상도식소고기국밥",
+    "menu_items": [
+      "경상도식소고기국밥",
+      "비엔나채소볶음",
+      "톳두부무침",
+      "숙주당근나물",
+      "멸치조림",
+      "깍두기"
+    ],
+    "price": 6000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "17:30",
+        "end": "19:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "cafeteria": "학생회관",
+    "meal_type": "아침",
+    "menu_name": "사골꼬마만두떡국",
+    "menu_items": [
+      "사골꼬마만두떡국",
+      "동그랑땡",
+      "건새우마늘쫑볶음",
+      "고들빼기무침",
+      "김치"
+    ],
+    "price": 1000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "08:30",
+        "end": "09:10"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "cafeteria": "학생회관",
+    "meal_type": "점심",
+    "menu_name": "라면",
+    "menu_items": [
+      "라면"
+    ],
+    "price": 2500,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:00",
+        "end": "13:50"
+      },
+      {
+        "start": "15:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "cafeteria": "학생회관",
+    "meal_type": "점심",
+    "menu_name": "버섯들깨탕",
+    "menu_items": [
+      "버섯들깨탕",
+      "계란장조림",
+      "치커리무침",
+      "깍두기"
+    ],
+    "price": 3800,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:00",
+        "end": "14:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "cafeteria": "학생회관",
+    "meal_type": "점심",
+    "menu_name": "순살감자탕",
+    "menu_items": [
+      "순살감자탕",
+      "콩나물잡채",
+      "고사리볶음",
+      "땅콩조림",
+      "깍두기",
+      "돈육:오스트리아산"
+    ],
+    "price": 5000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:00",
+        "end": "14:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "cafeteria": "학생회관",
+    "meal_type": "점심",
+    "menu_name": "오징어해장라면",
+    "menu_items": [
+      "오징어해장라면"
+    ],
+    "price": 3300,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:00",
+        "end": "13:50"
+      },
+      {
+        "start": "15:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "cafeteria": "학생회관",
+    "meal_type": "저녁",
+    "menu_name": "꽃게된장찌개",
+    "menu_items": [
+      "꽃게된장찌개",
+      "햄감자조림",
+      "표고양파볶음",
+      "김치"
+    ],
+    "price": 3800,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "17:00",
+        "end": "18:30"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "cafeteria": "학생회관",
+    "meal_type": "저녁",
+    "menu_name": "샤브샤브전골",
+    "menu_items": [
+      "샤브샤브전골",
+      "매콤어묵채",
+      "가지나물볶음",
+      "청경채겉절이",
+      "김치"
+    ],
+    "price": 5000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "17:00",
+        "end": "18:30"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "cafeteria": "양식당",
+    "meal_type": "점심",
+    "menu_name": "고구마치즈돈까스",
+    "menu_items": [
+      "고구마치즈돈까스"
+    ],
+    "price": 6000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "13:50"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "cafeteria": "양식당",
+    "meal_type": "점심",
+    "menu_name": "고추마요치킨",
+    "menu_items": [
+      "고추마요치킨"
+    ],
+    "price": 6000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "13:50"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "cafeteria": "양식당",
+    "meal_type": "점심",
+    "menu_name": "목살 스테이크&라이스",
+    "menu_items": [
+      "목살 스테이크&라이스"
+    ],
+    "price": 8000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "13:50"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "cafeteria": "양식당",
+    "meal_type": "점심",
+    "menu_name": "쏘이까스",
+    "menu_items": [
+      "쏘이까스"
+    ],
+    "price": 5500,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "13:50"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "cafeteria": "양식당",
+    "meal_type": "점심",
+    "menu_name": "치킨까스",
+    "menu_items": [
+      "치킨까스"
+    ],
+    "price": 6000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "13:50"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "cafeteria": "양식당",
+    "meal_type": "점심",
+    "menu_name": "투움바파스타(베이컨)",
+    "menu_items": [
+      "투움바파스타(베이컨)"
+    ],
+    "price": 7500,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "13:50"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "cafeteria": "양식당",
+    "meal_type": "점심",
+    "menu_name": "파스타샐러드",
+    "menu_items": [
+      "파스타샐러드"
+    ],
+    "price": 5000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "13:50"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "cafeteria": "이룸라운지",
+    "meal_type": "아침",
+    "menu_name": "김밥",
+    "menu_items": [
+      "김밥"
+    ],
+    "price": 3000,
+    "quantity_limit": 20,
+    "operating_hours": [
+      {
+        "start": "08:00",
+        "end": "09:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "cafeteria": "이룸라운지",
+    "meal_type": "점심",
+    "menu_name": "순살돼지고기김치찜",
+    "menu_items": [
+      "순살돼지고기김치찜",
+      "잡곡밥",
+      "매콤무채국",
+      "온두부",
+      "감자간장조림",
+      "궁채절임"
+    ],
+    "price": 7000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "14:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "cafeteria": "이룸라운지",
+    "meal_type": "저녁",
+    "menu_name": "김밥볶음밥",
+    "menu_items": [
+      "김밥볶음밥",
+      "꼬치어묵국",
+      "새우까스*타르타르",
+      "느타리볶음",
+      "고추지",
+      "떠먹는요구르트"
+    ],
+    "price": 7000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "17:30",
+        "end": "19:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "cafeteria": "자연과학관",
+    "meal_type": "점심",
+    "menu_name": "쭈돈새",
+    "menu_items": [
+      "쭈돈새",
+      "미역국",
+      "온두부&양념장",
+      "브로콜리맛살볶음",
+      "양배추부추무침",
+      "김치"
+    ],
+    "price": 6000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "14:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "cafeteria": "자연과학관",
+    "meal_type": "저녁",
+    "menu_name": "콩비지찌개",
+    "menu_items": [
+      "콩비지찌개",
+      "바싹불고기",
+      "감자조림",
+      "참나물유자무침",
+      "구운김",
+      "깍두기"
+    ],
+    "price": 6000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "17:30",
+        "end": "19:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "cafeteria": "학생회관",
+    "meal_type": "아침",
+    "menu_name": "소고기맑은무국",
+    "menu_items": [
+      "소고기맑은무국",
+      "해물부추전",
+      "도토리묵채소무침",
+      "열무된장나물",
+      "깍두기"
+    ],
+    "price": 1000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "08:30",
+        "end": "09:10"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "cafeteria": "학생회관",
+    "meal_type": "점심",
+    "menu_name": "닭갈비",
+    "menu_items": [
+      "닭갈비",
+      "유부우동국",
+      "핫도그&케찹",
+      "도라지무침",
+      "깍두기"
+    ],
+    "price": 5000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:00",
+        "end": "14:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "cafeteria": "학생회관",
+    "meal_type": "점심",
+    "menu_name": "라면",
+    "menu_items": [
+      "라면"
+    ],
+    "price": 2500,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:00",
+        "end": "13:50"
+      },
+      {
+        "start": "15:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "cafeteria": "학생회관",
+    "meal_type": "점심",
+    "menu_name": "부대찌개",
+    "menu_items": [
+      "부대찌개",
+      "김말이&칠리S",
+      "간장깻잎지",
+      "깍두기"
+    ],
+    "price": 3800,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:00",
+        "end": "14:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "cafeteria": "학생회관",
+    "meal_type": "점심",
+    "menu_name": "오징어해장라면",
+    "menu_items": [
+      "오징어해장라면"
+    ],
+    "price": 3300,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:00",
+        "end": "13:50"
+      },
+      {
+        "start": "15:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "cafeteria": "학생회관",
+    "meal_type": "저녁",
+    "menu_name": "돼지고기김치찌개",
+    "menu_items": [
+      "돼지고기김치찌개",
+      "새우튀김&소스",
+      "맛살브로콜리볶음",
+      "숙주나물무침",
+      "깍두기"
+    ],
+    "price": 5000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "17:00",
+        "end": "18:30"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "cafeteria": "학생회관",
+    "meal_type": "저녁",
+    "menu_name": "황태해장국",
+    "menu_items": [
+      "황태해장국",
+      "고추장멸치조림",
+      "미역줄기볶음",
+      "김치",
+      "황태:러시아연방"
+    ],
+    "price": 3800,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "17:00",
+        "end": "18:30"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "cafeteria": "양식당",
+    "meal_type": "점심",
+    "menu_name": "가쓰오볶음우동",
+    "menu_items": [
+      "가쓰오볶음우동"
+    ],
+    "price": 7000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "13:50"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "cafeteria": "양식당",
+    "meal_type": "점심",
+    "menu_name": "고구마치즈돈까스",
+    "menu_items": [
+      "고구마치즈돈까스"
+    ],
+    "price": 6000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "13:50"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "cafeteria": "양식당",
+    "meal_type": "점심",
+    "menu_name": "고추마요치킨",
+    "menu_items": [
+      "고추마요치킨"
+    ],
+    "price": 6000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "13:50"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "cafeteria": "양식당",
+    "meal_type": "점심",
+    "menu_name": "쏘이까스",
+    "menu_items": [
+      "쏘이까스"
+    ],
+    "price": 5500,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "13:50"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "cafeteria": "양식당",
+    "meal_type": "점심",
+    "menu_name": "치킨까스",
+    "menu_items": [
+      "치킨까스"
+    ],
+    "price": 6000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "13:50"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "cafeteria": "양식당",
+    "meal_type": "점심",
+    "menu_name": "통삼겹스테이크",
+    "menu_items": [
+      "통삼겹스테이크"
+    ],
+    "price": 8000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "13:50"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "cafeteria": "양식당",
+    "meal_type": "점심",
+    "menu_name": "파스타샐러드",
+    "menu_items": [
+      "파스타샐러드"
+    ],
+    "price": 5000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "13:50"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "cafeteria": "이룸라운지",
+    "meal_type": "아침",
+    "menu_name": "김밥",
+    "menu_items": [
+      "김밥"
+    ],
+    "price": 3000,
+    "quantity_limit": 20,
+    "operating_hours": [
+      {
+        "start": "08:00",
+        "end": "09:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "cafeteria": "이룸라운지",
+    "meal_type": "점심",
+    "menu_name": "규동덮밥",
+    "menu_items": [
+      "규동덮밥",
+      "잡곡밥",
+      "유부우동국물",
+      "고로케튀김",
+      "마카로니샐러드",
+      "오이지"
+    ],
+    "price": 7000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "14:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "cafeteria": "이룸라운지",
+    "meal_type": "점심",
+    "menu_name": "도쿄함박스테이크",
+    "menu_items": [
+      "도쿄함박스테이크",
+      "잡곡밥",
+      "유부우동국물",
+      "팬네토마토파스타",
+      "마카로니샐러드",
+      "오이지"
+    ],
+    "price": 7000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "14:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "cafeteria": "이룸라운지",
+    "meal_type": "저녁",
+    "menu_name": "오븐안동찜닭",
+    "menu_items": [
+      "오븐안동찜닭",
+      "잡곡밥",
+      "건새우아욱국",
+      "쫄면야채무침",
+      "청포묵*양념장",
+      "건파래자반"
+    ],
+    "price": 7000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "17:30",
+        "end": "19:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "cafeteria": "자연과학관",
+    "meal_type": "점심",
+    "menu_name": "콩나물밥&양념장",
+    "menu_items": [
+      "콩나물밥&양념장",
+      "햄찌개",
+      "순대부추찜",
+      "새송이볶음",
+      "고추지무침",
+      "깍두기"
+    ],
+    "price": 6000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "14:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "cafeteria": "자연과학관",
+    "meal_type": "저녁",
+    "menu_name": "고등어구이",
+    "menu_items": [
+      "고등어구이",
+      "소고기무국",
+      "김말이튀김",
+      "베이컨마늘쫑볶음",
+      "깻잎지무침",
+      "김치",
+      "고등어fish:러시아산"
+    ],
+    "price": 6000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "17:30",
+        "end": "19:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "cafeteria": "학생회관",
+    "meal_type": "아침",
+    "menu_name": "묵은지김치찌개",
+    "menu_items": [
+      "묵은지김치찌개",
+      "메추리알장조림",
+      "건파래자반",
+      "마카로니콘샐러드",
+      "깍두기"
+    ],
+    "price": 1000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "08:30",
+        "end": "09:10"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "cafeteria": "학생회관",
+    "meal_type": "점심",
+    "menu_name": "돼지고기순대국밥",
+    "menu_items": [
+      "돼지고기순대국밥",
+      "떡볶이",
+      "느타리양파볶음",
+      "치커리레몬무침",
+      "김치"
+    ],
+    "price": 5000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:00",
+        "end": "14:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "cafeteria": "학생회관",
+    "meal_type": "점심",
+    "menu_name": "라면",
+    "menu_items": [
+      "라면"
+    ],
+    "price": 2500,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:00",
+        "end": "13:50"
+      },
+      {
+        "start": "15:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "cafeteria": "학생회관",
+    "meal_type": "점심",
+    "menu_name": "오징어해장라면",
+    "menu_items": [
+      "오징어해장라면"
+    ],
+    "price": 3300,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:00",
+        "end": "13:50"
+      },
+      {
+        "start": "15:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "cafeteria": "학생회관",
+    "meal_type": "점심",
+    "menu_name": "청국장찌개",
+    "menu_items": [
+      "청국장찌개",
+      "갈비만두",
+      "콩나물무침",
+      "깍두기"
+    ],
+    "price": 3800,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:00",
+        "end": "14:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "cafeteria": "학생회관",
+    "meal_type": "저녁",
+    "menu_name": "닭곰탕",
+    "menu_items": [
+      "닭곰탕",
+      "떡산적스테이크",
+      "주키니볶음",
+      "아삭이고추된장무침",
+      "깍두기"
+    ],
+    "price": 5000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "17:00",
+        "end": "18:30"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "cafeteria": "학생회관",
+    "meal_type": "저녁",
+    "menu_name": "얼큰콩나물해장국",
+    "menu_items": [
+      "얼큰콩나물해장국",
+      "동부묵김무침",
+      "양념깻잎지",
+      "김치",
+      "해장국(오징어):칠레산"
+    ],
+    "price": 3800,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "17:00",
+        "end": "18:30"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "cafeteria": "양식당",
+    "meal_type": "점심",
+    "menu_name": "고구마치즈돈까스",
+    "menu_items": [
+      "고구마치즈돈까스"
+    ],
+    "price": 6000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "13:50"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "cafeteria": "양식당",
+    "meal_type": "점심",
+    "menu_name": "고추마요치킨",
+    "menu_items": [
+      "고추마요치킨"
+    ],
+    "price": 6000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "13:50"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "cafeteria": "양식당",
+    "meal_type": "점심",
+    "menu_name": "마제파스타",
+    "menu_items": [
+      "마제파스타"
+    ],
+    "price": 7000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "13:50"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "cafeteria": "양식당",
+    "meal_type": "점심",
+    "menu_name": "소시지&함박스테이크",
+    "menu_items": [
+      "소시지&함박스테이크"
+    ],
+    "price": 8000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "13:50"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "cafeteria": "양식당",
+    "meal_type": "점심",
+    "menu_name": "쏘이까스",
+    "menu_items": [
+      "쏘이까스"
+    ],
+    "price": 5500,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "13:50"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "cafeteria": "양식당",
+    "meal_type": "점심",
+    "menu_name": "치킨까스",
+    "menu_items": [
+      "치킨까스"
+    ],
+    "price": 6000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "13:50"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "cafeteria": "이룸라운지",
+    "meal_type": "아침",
+    "menu_name": "김밥",
+    "menu_items": [
+      "김밥"
+    ],
+    "price": 3000,
+    "quantity_limit": 20,
+    "operating_hours": [
+      {
+        "start": "08:00",
+        "end": "09:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "cafeteria": "이룸라운지",
+    "meal_type": "점심",
+    "menu_name": "소고기바몬드커리",
+    "menu_items": [
+      "소고기바몬드커리",
+      "잡곡밥",
+      "계란국",
+      "힐터치소시지",
+      "맛살꽈리볶음",
+      "콩나물겨자무침"
+    ],
+    "price": 7000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "14:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "cafeteria": "이룸라운지",
+    "meal_type": "저녁",
+    "menu_name": "동태매운탕",
+    "menu_items": [
+      "동태매운탕",
+      "잡곡밥",
+      "왕만두찜*초간장",
+      "지리멸치볶음",
+      "실곤약초무침",
+      "콩자반"
+    ],
+    "price": 7000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "17:30",
+        "end": "19:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "cafeteria": "자연과학관",
+    "meal_type": "점심",
+    "menu_name": "제육볶음",
+    "menu_items": [
+      "제육볶음",
+      "조랭이떡국",
+      "도토리묵무침",
+      "고사리나물",
+      "푸실리샐러드",
+      "깍두기"
+    ],
+    "price": 6000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:30",
+        "end": "14:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "cafeteria": "자연과학관",
+    "meal_type": "저녁",
+    "menu_name": "마파두부덮밥",
+    "menu_items": [
+      "마파두부덮밥",
+      "콩가루배추국",
+      "중화만두튀김",
+      "오이무침",
+      "요구르트",
+      "깍두기"
+    ],
+    "price": 6000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "17:30",
+        "end": "19:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "cafeteria": "학생회관",
+    "meal_type": "아침",
+    "menu_name": "장터국밥",
+    "menu_items": [
+      "장터국밥",
+      "생선까스&타르S",
+      "시래기된장지짐",
+      "무짠지채",
+      "김치"
+    ],
+    "price": 1000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "08:30",
+        "end": "09:10"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "cafeteria": "학생회관",
+    "meal_type": "점심",
+    "menu_name": "동태찌개",
+    "menu_items": [
+      "동태찌개",
+      "볼어묵조림",
+      "부추겉절이",
+      "김치",
+      "동태:러시아산"
+    ],
+    "price": 3800,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:00",
+        "end": "14:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "cafeteria": "학생회관",
+    "meal_type": "점심",
+    "menu_name": "라면",
+    "menu_items": [
+      "라면"
+    ],
+    "price": 2500,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:00",
+        "end": "13:50"
+      },
+      {
+        "start": "15:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "cafeteria": "학생회관",
+    "meal_type": "점심",
+    "menu_name": "오징어해장라면",
+    "menu_items": [
+      "오징어해장라면"
+    ],
+    "price": 3300,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:00",
+        "end": "13:50"
+      },
+      {
+        "start": "15:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "cafeteria": "학생회관",
+    "meal_type": "점심",
+    "menu_name": "훈제오리볶음밥",
+    "menu_items": [
+      "훈제오리볶음밥",
+      "두부된장국",
+      "치킨가스&머스타드",
+      "참나물겉절이",
+      "김치"
+    ],
+    "price": 5000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "11:00",
+        "end": "14:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "cafeteria": "학생회관",
+    "meal_type": "저녁",
+    "menu_name": "사골우거지탕",
+    "menu_items": [
+      "사골우거지탕",
+      "우엉채조림",
+      "마늘쫑볶음",
+      "깍두기"
+    ],
+    "price": 3800,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "17:00",
+        "end": "18:30"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "cafeteria": "학생회관",
+    "meal_type": "저녁",
+    "menu_name": "제육두루치기&온두부",
+    "menu_items": [
+      "제육두루치기&온두부",
+      "우동국",
+      "새송이피망볶음",
+      "무생채무침",
+      "김치"
+    ],
+    "price": 5000,
+    "quantity_limit": null,
+    "operating_hours": [
+      {
+        "start": "17:00",
+        "end": "18:30"
+      }
+    ]
+  }
+]
