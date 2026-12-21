@@ -37,7 +37,7 @@ class Tables(HTMLParser):
 
 def monday(today): return today-timedelta(days=today.weekday())
 
-def verify_week(html, week):
+def verify_week(html, week, code=None):
     parser=Tables(); parser.feed(html)
     # Full calendar date anchors the year; do not infer year from month/day alone.
     anchors=[]
@@ -46,16 +46,21 @@ def verify_week(html, week):
         except ValueError: pass
     if not any(monday(d)==week for d in anchors):
         raise ValueError("Requested week not confirmed by full date")
+    # Official empty weekly table is distinct from a missing table.
+    if code is not None:
+        from bs4 import BeautifulSoup
+        rows=BeautifulSoup(html,"html.parser").select("#week table tbody tr")
+        if len(rows)==1 and rows[0].get_text(strip=True)=="글이 없습니다.": return []
     candidates=[]
     for t in parser.tables:
         pairs=re.findall(r'(?<!\d)(\d{1,2})\s*/\s*(\d{1,2})\s*\(\s*[월화수목금토일]\s*\)',t)
-        if len(set(pairs))>=5 and all(x in t for x in ("조식","중식","석식")):
+        if len(set(pairs))>=(1 if code is not None else 5) and all(x in t for x in ("조식","중식","석식")):
             candidates.append((t,{(int(m),int(d)) for m,d in pairs}))
     if len(candidates)!=1: raise ValueError("Weekly table missing or ambiguous")
     t,actual=candidates[0]
     expected={(d.month,d.day) for d in (week+timedelta(days=i) for i in range(7))}
     weekdays={(d.month,d.day) for d in (week+timedelta(days=i) for i in range(5))}
-    if not weekdays<=actual<=expected: raise ValueError("Weekly date coverage mismatch")
+    if not actual<=expected or (code is None and not weekdays<=actual): raise ValueError("Weekly date coverage mismatch")
     return sorted(actual)
 
 def fetch(code):
@@ -72,14 +77,23 @@ def fetch(code):
     raise RuntimeError(f"{code}: {last}")
 
 def main():
-    p=argparse.ArgumentParser(); p.add_argument("--output",required=True); a=p.parse_args()
+    p=argparse.ArgumentParser(); p.add_argument("--output",required=True); p.add_argument("--diagnostics"); a=p.parse_args()
     week=monday(datetime.now(ZoneInfo("Asia/Seoul")).date())
-    snapshots={}
+    snapshots={}; errors={}
+    diagnostic=Path(a.diagnostics) if a.diagnostics else Path(a.output).parent / "collection"
+    diagnostic.mkdir(parents=True,exist_ok=True)
     for code,name in SCHOOLS.items():
-        html,url=fetch(code)
-        days=verify_week(html,week)
-        snapshots[code]={"cafeteria":name,"url":url,"days":days,"html":html,"sha256":sha256(html.encode()).hexdigest()}
+        try:
+            html,url=fetch(code)
+            (diagnostic / f"{code}.html").write_text(html,encoding="utf-8")
+            days=verify_week(html,week,code)
+            snapshots[code]={"cafeteria":name,"url":url,"days":days,"html":html,"sha256":sha256(html.encode()).hexdigest()}
+        except (OSError,ValueError,RuntimeError) as exc:
+            errors[code]={"cafeteria":name,"error":str(exc)}
+            print(f"{code} {name}: {exc}",flush=True)
         time.sleep(1)
+    (diagnostic / "report.json").write_text(json.dumps({"week_start":week.isoformat(),"validated":list(snapshots),"errors":errors},ensure_ascii=False,indent=2),encoding="utf-8")
+    if errors: raise ValueError("Collection failed; see per-cafeteria diagnostics")
     output=Path(a.output); output.parent.mkdir(parents=True,exist_ok=True)
     tmp=output.with_suffix(output.suffix+".tmp")
     tmp.write_text(json.dumps({"week_start":week.isoformat(),"collected_at":datetime.now(ZoneInfo("Asia/Seoul")).isoformat(),"snapshots":snapshots},ensure_ascii=False),encoding="utf-8")
