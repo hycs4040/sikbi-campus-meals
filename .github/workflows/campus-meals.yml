@@ -2,7 +2,14 @@ name: Publish UOS campus meals
 on:
   schedule:
     - cron: '0 0 * * 1'
+    - cron: '17 5 * * 1'
+    - cron: '17 10 * * 1'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/campus-meals.yml'
+      - 'collector/scripts/**'
 permissions:
   contents: write
 concurrency:
@@ -24,9 +31,10 @@ jobs:
       - name: Collect and validate current Seoul week
         run: |
           set -euo pipefail
-          dir="$(mktemp -d)"
+          dir="$RUNNER_TEMP/campus-meal-diagnostic"
+          mkdir -p "$dir"
           for attempt in 1 2 3; do
-            if python collector/scripts/collect_uos.py --output "$dir/snapshots.json" &&
+            if python collector/scripts/collect_uos.py --output "$dir/snapshots.json" --diagnostics "$dir/attempt-$attempt" &&
               python collector/scripts/extract_uos.py "$dir/snapshots.json" "$dir/meals.json" &&
               python collector/scripts/publish_week.py "$dir/meals.json" "$dir/validated" --schema collector/schemas/meal.schema.json; then
               week="$(python -c 'import json,sys; print(json.load(open(sys.argv[1]))["week_start"])' "$dir/validated/status.json")"
@@ -50,3 +58,11 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'Publish validated UOS campus meals'
           git push origin HEAD:main
+      - name: Preserve diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: campus-meal-diagnostics
+          path: ${{ runner.temp }}/campus-meal-diagnostic/
+          retention-days: 3
+          if-no-files-found: warn
