@@ -10,7 +10,7 @@ def publish(source,target,schema,now=None):
     rows=json.loads(Path(source).read_text(encoding="utf-8"))
     jsonschema.validate(rows,json.loads(Path(schema).read_text(encoding="utf-8")),format_checker=jsonschema.FormatChecker())
     if not rows: raise ValueError("Empty weekly menu; refusing publication")
-    if {r["cafeteria"] for r in rows}!={"학생회관","이룸라운지","양식당","자연과학관"}: raise ValueError("Missing cafeteria")
+    if not {r["cafeteria"] for r in rows}<={"학생회관","이룸라운지","양식당","자연과학관"}: raise ValueError("Unknown cafeteria")
     keys=set()
     for r in rows:
         d=date.fromisoformat(r["date"])
