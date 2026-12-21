@@ -34,6 +34,12 @@ def split(lines):
 
 def parse_cell(code,meal,lines):
     if not lines or all(re.fullmatch(r'[-–]|미운영|운영하지 않습니다\.?|휴무',s) for s in lines):return []
+    if len(lines)==1 and re.fullmatch(r'(?:방학\s*중\s*미운영|성탄절\s*휴무|겨울방학[!！]*)',lines[0]):return []
+    # Only a whole-cell closure for this meal may suppress a menu.
+    if len(lines) == 1 and re.fullmatch(
+        rf'\s*[*※]?\s*(?:[^\n]*?(?:으로|로|인해|때문에)\s+)?{re.escape(meal)}\s*(?:없음|미운영)[.!]?\s*', lines[0]
+    ):
+        return []
     out=[]; common=hours(' '.join(lines));
     def add(items,p=None,h=None,q=None,corner='',side=False):
         if not items:raise ValueError('Empty menu block')
@@ -89,6 +95,7 @@ def extract(snapshot):
         soup=BeautifulSoup(html,'html.parser'); h=soup.select_one('h3')
         if not h or h.get_text(' ',strip=True)!=HEADS[code]:raise ValueError('Cafeteria mismatch')
         rows=soup.select('#week table tbody tr');seen=set()
+        if len(rows)==1 and rows[0].get_text(strip=True)=='글이 없습니다.' and v['days']==[]:continue
         for row in rows:
             cells=row.find_all(['th','td'],recursive=False)
             if len(cells)!=7:raise ValueError('Unexpected row layout')
@@ -100,10 +107,10 @@ def extract(snapshot):
             for i,meal in enumerate(MEALS):
                 if cells[1+i*2].get_text(strip=True)!=meal:raise ValueError('Meal header mismatch')
                 lines=list(cells[2+i*2].stripped_strings)
-                if not lines and not ((code=='030' and meal!='중식') or (code=='040' and meal=='조식')):raise ValueError(f'Unresolved empty cell: {code} {d} {meal}')
+                if not lines and not ((code=='030' and meal!='중식') or (code in ('020','040') and meal=='조식')):raise ValueError(f'Unresolved empty cell: {code} {d} {meal}')
                 for r in parse_cell(code,meal,lines):
                     raw.append(dict(r,date=d.isoformat(),cafeteria=NAMES[code],meal_type=meal,special_operation=bool(lines and code=='030' and meal!='중식')))
-        if not {week+timedelta(days=i) for i in range(5)}<=seen:raise ValueError('Missing weekday')
+        if seen!={dates[tuple(pair)] for pair in v['days']}:raise ValueError('Date coverage differs from verified source')
     result,warnings=normalize(raw,'uos',week.isoformat())
     if warnings:raise ValueError('; '.join(warnings))
     return result
