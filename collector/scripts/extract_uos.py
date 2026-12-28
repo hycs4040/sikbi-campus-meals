@@ -32,7 +32,17 @@ def split(lines):
     if cur:blocks.append((label,cur))
     return blocks
 
+def is_closure(meal, lines):
+    # Match only whole-cell notices, never a notice embedded in a real menu.
+    if not lines: return False
+    text=' '.join(lines).strip().strip('*※!！. ')
+    if re.fullmatch(r'(?:[-–—]|미운영|운영\s*안함|운영하지\s*않습니다|휴무)', text): return True
+    if re.fullmatch(r'(?:신정|설날|설\s*연휴|추석|추석\s*연휴|성탄절|크리스마스|공휴일|대체공휴일|개천절|한글날|현충일|광복절|삼일절|어린이날|부처님\s*오신\s*날|선거일|방학\s*중|동계방학|겨울방학|하계방학|여름방학)\s*(?:휴무|미운영|운영\s*안함|운영하지\s*않습니다)', text): return True
+    if re.fullmatch(r'(?:겨울방학|여름방학)', text): return True
+    return bool(re.fullmatch(rf'(?:[^\n]*?(?:으로|로|인해|때문에)\s+)?{re.escape(meal)}\s*(?:없음|미운영|휴무|운영\s*안함)', text))
+
 def parse_cell(code,meal,lines):
+    if is_closure(meal,lines): return []
     if not lines or all(re.fullmatch(r'[-–]|미운영|운영하지 않습니다\.?|휴무',s) for s in lines):return []
     if len(lines)==1 and re.fullmatch(r'(?:방학\s*중\s*미운영|성탄절\s*휴무|겨울방학[!！]*)',lines[0]):return []
     # Only a whole-cell closure for this meal may suppress a menu.
@@ -84,39 +94,62 @@ def parse_cell(code,meal,lines):
     if not out:raise ValueError('Nonempty cell yielded no menus')
     return out
 
-def extract(snapshot):
-    week=date.fromisoformat(snapshot['week_start']); assert week.weekday()==0
+def extract_cafeteria(code,v,week):
     dates={(d.month,d.day):d for d in (week+timedelta(days=i) for i in range(7))}
-    if set(snapshot['snapshots'])!=set(NAMES):raise ValueError('Missing cafeteria')
     raw=[]
-    for code,v in snapshot['snapshots'].items():
-        html=v['html']
-        if sha256(html.encode()).hexdigest()!=v['sha256']:raise ValueError('Snapshot hash mismatch')
-        soup=BeautifulSoup(html,'html.parser'); h=soup.select_one('h3')
-        if not h or h.get_text(' ',strip=True)!=HEADS[code]:raise ValueError('Cafeteria mismatch')
-        rows=soup.select('#week table tbody tr');seen=set()
-        if len(rows)==1 and rows[0].get_text(strip=True)=='글이 없습니다.' and v['days']==[]:continue
-        for row in rows:
-            cells=row.find_all(['th','td'],recursive=False)
-            if len(cells)!=7:raise ValueError('Unexpected row layout')
-            m=re.fullmatch(r'(\d{1,2})/(\d{1,2})\s*\(([월화수목금토일])\)',cells[0].get_text(strip=True))
-            if not m:raise ValueError('Missing date')
-            d=dates[(int(m[1]),int(m[2]))]
-            if d in seen or '월화수목금토일'[d.weekday()]!=m[3]:raise ValueError('Date mismatch')
-            seen.add(d)
-            for i,meal in enumerate(MEALS):
-                if cells[1+i*2].get_text(strip=True)!=meal:raise ValueError('Meal header mismatch')
-                lines=list(cells[2+i*2].stripped_strings)
-                if not lines and not ((code=='030' and meal!='중식') or (code in ('020','040') and meal=='조식')):raise ValueError(f'Unresolved empty cell: {code} {d} {meal}')
-                for r in parse_cell(code,meal,lines):
-                    raw.append(dict(r,date=d.isoformat(),cafeteria=NAMES[code],meal_type=meal,special_operation=bool(lines and code=='030' and meal!='중식')))
-        if seen!={dates[tuple(pair)] for pair in v['days']}:raise ValueError('Date coverage differs from verified source')
+    html=v['html']
+    if sha256(html.encode()).hexdigest()!=v['sha256']:raise ValueError('Snapshot hash mismatch')
+    soup=BeautifulSoup(html,'html.parser'); h=soup.select_one('h3')
+    if not h or h.get_text(' ',strip=True)!=HEADS[code]:raise ValueError('Cafeteria mismatch')
+    rows=soup.select('#week table tbody tr');seen=set()
+    if len(rows)==1 and rows[0].get_text(strip=True)=='글이 없습니다.' and v['days']==[]:return []
+    for row in rows:
+        cells=row.find_all(['th','td'],recursive=False)
+        if len(cells)!=7:raise ValueError('Unexpected row layout')
+        m=re.fullmatch(r'(\d{1,2})/(\d{1,2})\s*\(([월화수목금토일])\)',cells[0].get_text(strip=True))
+        if not m:raise ValueError('Missing date')
+        d=dates[(int(m[1]),int(m[2]))]
+        if d in seen or '월화수목금토일'[d.weekday()]!=m[3]:raise ValueError('Date mismatch')
+        seen.add(d)
+        for i,meal in enumerate(MEALS):
+            if cells[1+i*2].get_text(strip=True)!=meal:raise ValueError('Meal header mismatch')
+            lines=list(cells[2+i*2].stripped_strings)
+            if not lines and not ((code=='030' and meal!='중식') or (code in ('020','040') and meal=='조식')):raise ValueError(f'Unresolved empty cell: {code} {d} {meal}')
+            for r in parse_cell(code,meal,lines):
+                raw.append(dict(r,date=d.isoformat(),cafeteria=NAMES[code],meal_type=meal,special_operation=bool(lines and code=='030' and meal!='중식')))
+    if seen!={dates[tuple(pair)] for pair in v['days']}:raise ValueError('Date coverage differs from verified source')
     result,warnings=normalize(raw,'uos',week.isoformat())
     if warnings:raise ValueError('; '.join(warnings))
     return result
 
+def extract_with_report(snapshot):
+    week=date.fromisoformat(snapshot['week_start'])
+    if week.weekday()!=0:raise ValueError('Week must start Monday')
+    rows=[]; verified=[]; errors={}
+    for code,name in NAMES.items():
+        if code not in snapshot['snapshots']:
+            errors[name]=snapshot.get('errors',{}).get(code,{}).get('error','Missing cafeteria snapshot')
+            continue
+        try:
+            rows.extend(extract_cafeteria(code,snapshot['snapshots'][code],week))
+            verified.append(name)
+        except (ValueError,KeyError,TypeError,AssertionError) as exc:
+            errors[name]=str(exc)
+            print(f'{name}: {exc}',flush=True)
+    if not verified: raise ValueError('No cafeteria extracted successfully')
+    rows.sort(key=lambda r:(r['date'],r['cafeteria'],['아침','점심','저녁'].index(r['meal_type']),r['menu_name']))
+    return rows,dict(week_start=week.isoformat(),verified_cafeterias=verified,errors=errors)
+
+def extract(snapshot):
+    rows,report=extract_with_report(snapshot)
+    if report['errors']:raise ValueError(str(report['errors']))
+    return rows
+
 def main():
-    p=argparse.ArgumentParser();p.add_argument('snapshot');p.add_argument('output');a=p.parse_args()
-    result=extract(json.loads(Path(a.snapshot).read_text(encoding='utf-8')))
+    p=argparse.ArgumentParser();p.add_argument('snapshot');p.add_argument('output');p.add_argument('--report');a=p.parse_args()
+    snapshot=json.loads(Path(a.snapshot).read_text(encoding='utf-8'))
+    result,report=extract_with_report(snapshot)
+    report_path=Path(a.report) if a.report else Path(a.output).with_suffix('.report.json')
+    report_path.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     target=Path(a.output);tmp=target.with_suffix('.tmp');tmp.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8');tmp.replace(target)
 if __name__=='__main__':main()
