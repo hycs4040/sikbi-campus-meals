@@ -1,7 +1,15 @@
 {
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "updated_at": "2026-12-28T21:01:21.982+09:00",
+  "updated_at": "2026-12-28T21:13:41.689779+09:00",
   "status": "ready",
-  "count": 35
+  "count": 31,
+  "verified_cafeterias": [
+    "양식당",
+    "이룸라운지",
+    "자연과학관",
+    "학생회관"
+  ],
+  "unverified_cafeterias": [],
+  "retained_cafeterias": []
 }

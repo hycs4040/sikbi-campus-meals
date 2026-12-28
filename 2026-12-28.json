@@ -68,27 +68,6 @@
     "date": "2026-12-28",
     "cafeteria": "학생회관",
     "meal_type": "점심",
-    "menu_name": "삶은계란",
-    "menu_items": [
-      "삶은계란"
-    ],
-    "price": 400,
-    "quantity_limit": null,
-    "operating_hours": [
-      {
-        "start": "11:00",
-        "end": "13:50"
-      },
-      {
-        "start": "15:00",
-        "end": "17:00"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-28",
-    "cafeteria": "학생회관",
-    "meal_type": "점심",
     "menu_name": "삼겹살김치찌개",
     "menu_items": [
       "삼겹살김치찌개",
@@ -195,7 +174,7 @@
     "menu_name": "꿔바로우탕수육",
     "menu_items": [
       "꿔바로우탕수육",
-      "잡곡밥",
+      "잡곡밥)",
       "콩나물국",
       "연두부*간장양념장",
       "우엉땅콩조림",
@@ -300,27 +279,6 @@
     "date": "2026-12-29",
     "cafeteria": "학생회관",
     "meal_type": "점심",
-    "menu_name": "삶은계란",
-    "menu_items": [
-      "삶은계란"
-    ],
-    "price": 400,
-    "quantity_limit": null,
-    "operating_hours": [
-      {
-        "start": "11:00",
-        "end": "13:50"
-      },
-      {
-        "start": "15:00",
-        "end": "17:00"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-29",
-    "cafeteria": "학생회관",
-    "meal_type": "점심",
     "menu_name": "오징어해장라면",
     "menu_items": [
       "오징어해장라면"
@@ -347,7 +305,8 @@
       "황태콩나물해장국",
       "볶음김치&온두부",
       "가지무침",
-      "깍두기"
+      "깍두기",
+      "황태:러시아산"
     ],
     "price": 3800,
     "quantity_limit": null,
@@ -473,27 +432,6 @@
       "라면"
     ],
     "price": 2500,
-    "quantity_limit": null,
-    "operating_hours": [
-      {
-        "start": "11:00",
-        "end": "13:50"
-      },
-      {
-        "start": "15:00",
-        "end": "17:00"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-30",
-    "cafeteria": "학생회관",
-    "meal_type": "점심",
-    "menu_name": "삶은계란",
-    "menu_items": [
-      "삶은계란"
-    ],
-    "price": 400,
     "quantity_limit": null,
     "operating_hours": [
       {
@@ -641,8 +579,7 @@
       "갈치구이",
       "두부된장국",
       "감자채볶음",
-      "치커리사과무침",
-      "바람떡",
+      "치커리사과무침,바람떡",
       "김치"
     ],
     "price": 5000,
@@ -692,27 +629,6 @@
       {
         "start": "11:00",
         "end": "14:00"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-31",
-    "cafeteria": "학생회관",
-    "meal_type": "점심",
-    "menu_name": "삶은계란",
-    "menu_items": [
-      "삶은계란"
-    ],
-    "price": 400,
-    "quantity_limit": null,
-    "operating_hours": [
-      {
-        "start": "11:00",
-        "end": "13:50"
-      },
-      {
-        "start": "15:00",
-        "end": "17:00"
       }
     ]
   },
